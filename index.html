@@ -1,29 +1,508 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="The copywriting portfolio of Rughshana Sait, a digital copywriter specialising in website copy, SEO content, storytelling and marketing communications.">
-<title>Rughshana Sait | Copywriter</title>
-<style>
-:root{--ink:#202a29;--muted:#68716d;--paper:#f6f4ee;--cream:#ebe7dc;--green:#405c50;--lime:#d8e1c8;--line:#d9d8cf;--white:#fffefa;--serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;padding:25px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.04em}.brand{font-family:var(--serif);font-size:20px;font-weight:bold;text-decoration:none}.navlinks{display:flex;gap:25px}.navlinks a{text-decoration:none;color:var(--muted)}.hero{padding:100px 0 90px;display:grid;grid-template-columns:1.3fr .7fr;gap:60px;align-items:center}.eyebrow,.kicker{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:bold;color:var(--green)}h1,h2,h3,p{margin-top:0}h1{font:clamp(54px,8vw,98px)/.98 var(--serif);letter-spacing:-.055em;margin:22px 0}.hero p{max-width:610px;color:#505b56;font-size:18px}.hero-note{background:var(--lime);padding:34px;border-radius:2px;transform:rotate(1.5deg)}.hero-note .big{font:36px/1.15 var(--serif);margin:12px 0}.hero-note p{font-size:14px;margin:0}.button{display:inline-block;background:var(--green);color:white;text-decoration:none;padding:13px 20px;margin-top:18px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:grid;grid-template-columns:.55fr 1.45fr;gap:50px;margin-bottom:38px}.section h2{font:clamp(36px,5vw,58px)/1.05 var(--serif);letter-spacing:-.035em;margin:0}.section-intro{max-width:650px;color:var(--muted);font-size:16px}.story{display:grid;grid-template-columns:1fr 1fr;gap:55px}.story p{color:#505b56}.pull{font:30px/1.25 var(--serif);color:var(--green);border-left:3px solid var(--green);padding-left:22px;align-self:start}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.service{background:var(--white);padding:27px;min-height:190px}.service .num{font:14px var(--serif);color:var(--green)}.service h3{font:25px var(--serif);margin:24px 0 8px}.service p{font-size:14px;color:var(--muted);margin:0}.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.work{background:var(--white);padding:30px;border:1px solid var(--line);display:flex;flex-direction:column;min-height:250px}.work-top{display:flex;justify-content:space-between;gap:10px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:.1em;color:var(--green);border:1px solid var(--line);padding:5px 8px;height:max-content}.work h3{font:30px/1.1 var(--serif);margin:26px 0 10px}.work p{font-size:14px;color:var(--muted);max-width:500px}.work small{margin-top:auto;color:var(--green);font-size:11px;letter-spacing:.08em;text-transform:uppercase}.note{margin-top:18px;padding:15px 18px;background:var(--cream);font-size:12px;color:#59615b}.process{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.step{border-top:1px solid var(--green);padding-top:15px}.step strong{font:26px var(--serif);color:var(--green)}.step h3{font:23px var(--serif);margin:12px 0 7px}.step p{font-size:13px;color:var(--muted)}.closing{background:var(--green);color:#fff;padding:75px 0}.closing .kicker{color:var(--lime)}.closing h2{font:clamp(40px,6vw,70px)/1.05 var(--serif);max-width:760px;margin:18px 0}.closing p{color:#e1e8df;max-width:600px}.closing a{color:white}.footer{padding:25px 0;display:flex;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}
-@media(max-width:760px){.nav{align-items:flex-start;gap:15px}.navlinks{gap:12px;flex-wrap:wrap;justify-content:flex-end;font-size:11px}.hero{grid-template-columns:1fr;padding:70px 0;gap:30px}.hero-note{max-width:430px}.section{padding:60px 0}.section-head,.story{grid-template-columns:1fr;gap:20px}.services{grid-template-columns:1fr 1fr}.work-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.footer{flex-direction:column}}@media(max-width:430px){.wrap{width:min(100% - 30px,1120px)}.services{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.navlinks{max-width:190px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rughshana Sait is a copywriter who brings research, storytelling and a little personality to website copy and content.">
+  <title>Rughshana Sait | Copywriter</title>
+  <style>
+    :root {
+      --cream: #f8f4ef;
+      --paper: #fffdfb;
+      --plum: #713b55;
+      --plum-dark: #49283a;
+      --rose: #e7b3c1;
+      --rose-light: #f3dce2;
+      --ink: #29232a;
+      --muted: #70666d;
+      --line: #e7dcd8;
+      --sage: #dce4d8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Arial, Helvetica, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+    header {
+      padding: 23px 0;
+      border-bottom: 1px solid var(--line);
+      background: rgba(248,244,239,.92);
+    }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; text-decoration: none; font-size: 1.05rem; }
+    .brand span { color: var(--plum); }
+    nav { display: flex; gap: 25px; flex-wrap: wrap; }
+    nav a { text-decoration: none; font-size: .88rem; color: var(--muted); }
+    nav a:hover { color: var(--plum); }
+    .hero { padding: 105px 0 92px; position: relative; overflow: hidden; }
+    .hero:after {
+      content: "✳";
+      position: absolute;
+      right: 4%;
+      top: 45px;
+      color: var(--rose);
+      font-size: clamp(110px, 20vw, 250px);
+      line-height: 1;
+      transform: rotate(12deg);
+      z-index: 0;
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 850px; }
+    .eyebrow {
+      display: inline-block;
+      color: var(--plum);
+      background: var(--rose-light);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: .75rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      font-family: var(--serif);
+      font-weight: 500;
+      font-size: clamp(3.3rem, 8vw, 7rem);
+      line-height: .98;
+      letter-spacing: -.065em;
+      max-width: 850px;
+      margin: 25px 0;
+    }
+    h1 em { color: var(--plum); font-weight: 500; }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: 1.15rem; }
+    .hero-copy strong { color: var(--ink); }
+    .hero-actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; margin-top: 32px; }
+    .button {
+      display: inline-block;
+      padding: 13px 21px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: .9rem;
+      background: var(--plum);
+      color: white;
+      transition: transform .2s, background .2s;
+    }
+    .button:hover { background: var(--plum-dark); transform: translateY(-2px); }
+    .text-link { color: var(--plum); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+    .ticker {
+      background: var(--plum);
+      color: white;
+      padding: 13px 0;
+      overflow: hidden;
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+    .ticker span { padding: 0 25px; }
+    section { padding: 88px 0; }
+    .section-head { display: grid; grid-template-columns: .7fr 1.3fr; gap: 35px; align-items: start; margin-bottom: 42px; }
+    .section-kicker { color: var(--plum); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+    h2 {
+      font-family: var(--serif);
+      font-size: clamp(2.4rem, 5vw, 4.2rem);
+      line-height: 1.04;
+      letter-spacing: -.05em;
+      font-weight: 500;
+      margin: 0;
+    }
+    h2 em { color: var(--plum); }
+    .section-intro { max-width: 650px; color: var(--muted); margin: 14px 0 0; }
+    .about-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 55px; align-items: start; }
+    .about-copy p { margin: 0 0 18px; color: var(--muted); font-size: 1.04rem; }
+    .about-copy p strong { color: var(--ink); }
+    .pullquote {
+      background: var(--rose-light);
+      border-radius: 22px;
+      padding: 32px;
+      position: sticky;
+      top: 25px;
+    }
+    .pullquote .quote-mark { color: var(--plum); font-family: var(--serif); font-size: 4rem; line-height: .7; }
+    .pullquote blockquote {
+      margin: 15px 0 18px;
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 3vw, 2.5rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .pullquote p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .approach { background: var(--paper); }
+    .approach-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .approach-card {
+      padding: 27px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fff;
+      min-height: 235px;
+    }
+    .approach-card .number { color: var(--plum); font-family: var(--serif); font-size: 2.3rem; }
+    .approach-card h3 { font-family: var(--serif); font-size: 1.55rem; font-weight: 500; margin: 12px 0 8px; }
+    .approach-card p { color: var(--muted); font-size: .94rem; margin: 0; }
+    .work-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .work-card {
+      border-radius: 20px;
+      padding: 30px;
+      min-height: 245px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--paper);
+      border: 1px solid var(--line);
+    }
+    .work-card:nth-child(2) { background: var(--rose-light); }
+    .work-card:nth-child(3) { background: #eee8e1; }
+    .work-card:nth-child(4) { background: #e6e9e1; }
+    .work-card:nth-child(5) { background: #f0e3e8; }
+    .work-card:nth-child(6) { background: var(--plum-dark); color: white; }
+    .work-type { font-size: .72rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; opacity: .72; }
+    .work-card h3 { font-family: var(--serif); font-size: 2rem; font-weight: 500; letter-spacing: -.04em; margin: 22px 0 8px; }
+    .work-card p { max-width: 440px; margin: 0; color: var(--muted); font-size: .94rem; }
+    .work-card:nth-child(6) p { color: #e9dfe4; }
+    .work-note { color: var(--muted); font-size: .85rem; margin-top: 22px; }
+    .internet { background: var(--plum-dark); color: white; }
+    .internet .section-kicker { color: var(--rose); }
+    .internet h2 em { color: var(--rose); }
+    .internet .section-intro { color: #e6d9df; }
+    .idea-panel {
+      margin-top: 38px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 22px;
+      padding: 32px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: center;
+    }
+    .idea-panel h3 { font-family: var(--serif); font-size: 2rem; line-height: 1.1; font-weight: 500; margin: 0 0 12px; }
+    .idea-panel p { color: #e6d9df; margin: 0; }
+    .idea-sticker {
+      background: var(--rose);
+      color: var(--plum-dark);
+      padding: 28px;
+      border-radius: 16px;
+      font-family: var(--serif);
+      font-size: clamp(1.7rem, 4vw, 3rem);
+      line-height: 1.08;
+      transform: rotate(2deg);
+      text-align: center;
+    }
+    .skills-wrap { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+    .skill { border: 1px solid var(--line); border-radius: 999px; padding: 9px 15px; color: var(--muted); font-size: .86rem; background: var(--paper); }
+    .process { background: var(--paper); }
+    .process-list { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 38px; }
+    .process-item { border-top: 2px solid var(--rose); padding-top: 18px; }
+    .process-item h3 { font-family: var(--serif); font-size: 1.45rem; font-weight: 500; margin: 0 0 8px; }
+    .process-item p { color: var(--muted); font-size: .9rem; margin: 0; }
+    .experience { display: grid; grid-template-columns: .7fr 1.3fr; gap: 35px; }
+    .timeline { border-left: 1px solid var(--line); padding-left: 27px; }
+    .role { position: relative; padding: 0 0 28px; }
+    .role:before { content: ""; position: absolute; left: -33px; top: 8px; width: 11px; height: 11px; border-radius: 50%; background: var(--plum); border: 3px solid var(--cream); }
+    .role h3 { margin: 0; font-size: 1.08rem; }
+    .role .meta { color: var(--plum); font-size: .86rem; font-weight: 700; margin: 3px 0 8px; }
+    .role p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .contact { background: var(--rose-light); }
+    .contact-inner { display: grid; grid-template-columns: 1.2fr .8fr; gap: 40px; align-items: end; }
+    .contact h2 { max-width: 680px; }
+    .contact p { color: var(--muted); max-width: 580px; }
+    .contact-links { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+    .contact-links a { color: var(--plum); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; overflow-wrap: anywhere; }
+    footer { padding: 25px 0; background: var(--ink); color: #e9e0e4; font-size: .82rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    footer strong { color: var(--rose); }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 34px, 620px); }
+      header { padding: 17px 0; }
+      .nav { align-items: flex-start; flex-direction: column; gap: 12px; }
+      nav { gap: 15px; }
+      .hero { padding: 75px 0 68px; }
+      .hero:after { right: -20px; top: 20px; opacity: .55; }
+      section { padding: 66px 0; }
+      .section-head, .about-grid, .experience, .contact-inner, .idea-panel { grid-template-columns: 1fr; gap: 22px; }
+      .pullquote { position: static; }
+      .approach-grid, .process-list { grid-template-columns: 1fr 1fr; }
+      .work-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .approach-grid, .process-list { grid-template-columns: 1fr; }
+      h1 { font-size: 3.25rem; }
+      .hero-copy { font-size: 1rem; }
+      .work-card { min-height: 210px; }
+    }
+  </style>
 </head>
 <body>
-<header class="wrap nav"><a class="brand" href="#home">Rughshana Sait<span style="color:#718878">.</span></a><nav class="navlinks"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#contact">Contact</a></nav></header>
-<main id="home">
-<section class="wrap hero"><div><div class="eyebrow">Digital copywriter · SEO content · Storytelling</div><h1>Words should<br>feel like people.</h1><p>I turn research, ideas and sometimes rather complicated subject matter into clear, thoughtful content that people actually want to read. A little personality goes a long way. So does knowing when to leave the jokes out.</p><a class="button" href="#work">Explore selected work</a></div><aside class="hero-note"><div class="eyebrow">My writing philosophy</div><div class="big">“Would I keep reading if I were the customer?”</div><p>That is usually where I start. The answer shapes the tone, the message and the experience.</p></aside></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="kicker">01 / The introduction</div><h2>Good writing informs. Great writing makes you feel something.</h2></div><div class="story"><div><p>I'm Rughshana Sait, a digital copywriter with a background in marketing and a soft spot for storytelling. My approach is human first. I want content to sound like it belongs in a real conversation, not as though someone copied a paragraph out of an encyclopaedia and called it a day.</p><p>Depending on the brand and the brief, that might mean warmth, wit and a touch of sarcasm. It might also mean a more formal, measured voice. The point is not to make every brand sound like me. It is to understand what makes that brand itself, then write in a way that feels natural to its audience.</p></div><div><p>I started out as a poet, which is a slightly unusual route into copywriting. During the interview process for my first role, I was asked to submit a poem. I wrote about the interview itself while anxiously waiting to hear back. It turns out that putting nervous energy into words can occasionally pay off.</p><p>I joined as a Marketing Intern, grew into a broader marketing role and worked closely with the Marketing Manager, learning the craft along the way. Today, I am the resident copywriter, overseeing content across client websites, company channels and ongoing editorial projects.</p></div></div><div class="pull" style="margin-top:35px">“If I wouldn't want to read it, why would I expect someone else to?”</div></div></section>
-<section class="section" id="expertise"><div class="wrap"><div class="section-head"><div class="kicker">02 / What I do</div><h2>Strategy behind the words. People at the centre.</h2><p class="section-intro">I work across the content journey, from understanding a business and its audience to shaping the message, writing the copy and getting it ready for publication.</p></div><div class="services"><article class="service"><div class="num">01</div><h3>Website copy</h3><p>Brand-aligned website content shaped around sitemaps, services, audience needs and clear calls to action.</p></article><article class="service"><div class="num">02</div><h3>SEO and discovery</h3><p>Research-led content informed by search intent, SEO principles and emerging approaches to GEO and AEO.</p></article><article class="service"><div class="num">03</div><h3>Blogs and articles</h3><p>Useful, engaging long-form content that makes a topic easier to understand and worth spending time with.</p></article><article class="service"><div class="num">04</div><h3>Case studies</h3><p>Project stories that connect a client's challenge with the thinking, work and outcome behind the solution.</p></article><article class="service"><div class="num">05</div><h3>Newsletters</h3><p>Editorial themes, introductions and curated updates that give readers a reason to open the next edition.</p></article><article class="service"><div class="num">06</div><h3>Marketing content</h3><p>Social copy, campaign messaging and brand communications adapted to the platform and the people reading.</p></article></div></div></section>
-<section class="section" id="work"><div class="wrap"><div class="section-head"><div class="kicker">03 / Selected work</div><h2>A few projects, a few different voices.</h2><p class="section-intro">My work spans different industries and audiences. The common thread is research, clarity and a close eye on the client's brand voice.</p></div><div class="work-grid">
-<article class="work"><div class="work-top"><span class="kicker">Website copywriting</span><span class="tag">Technology</span></div><h3>Plumrus</h3><p>Website copy developed to communicate the business and its offering in a way that aligns with its brand identity and speaks clearly to its intended audience.</p><small>Website content · Brand alignment</small></article>
-<article class="work"><div class="work-top"><span class="kicker">Awareness content</span><span class="tag">Health</span></div><h3>HASA</h3><p>Helped shape the layout and content for a new awareness hub, including awareness-date copy and supporting articles explaining the significance of each date, with relevant emergency contact information.</p><small>Content structure · Articles · Public information</small></article>
-<article class="work"><div class="work-top"><span class="kicker">Editorial writing</span><span class="tag">Publishing</span></div><h3>Barno</h3><p>Blog content written for an online audience, with an emphasis on making each topic approachable, engaging and useful to the reader.</p><small>Blog writing</small></article>
-<article class="work"><div class="work-top"><span class="kicker">Newsletter content</span><span class="tag">Business</span></div><h3>Spaas</h3><p>Occasional newsletter writing, bringing together the right introduction and message while keeping the content aligned with the brand's communication style.</p><small>Newsletter copy</small></article>
-<article class="work"><div class="work-top"><span class="kicker">Content strategy</span><span class="tag">Digital agency</span></div><h3>Big Beard Web Solutions</h3><p>Ongoing copywriting across company website content, blogs, project content, social media and newsletters. I also coordinate yearly blog planning, assign content tasks and manage deadlines through to publication readiness.</p><small>Editorial planning · Website · Blogs · Social</small></article>
-<article class="work"><div class="work-top"><span class="kicker">Website content</span><span class="tag">Professional services</span></div><h3>Client website projects</h3><p>Website copy created from development sitemaps, brand guidelines and business information, followed by a client review process and implementation of feedback.</p><small>Research · Website copy · Review and refinement</small></article>
-</div><div class="note"><strong>Portfolio note:</strong> These project summaries describe the scope of my work. Approved writing extracts, live links and project visuals can be added here as they are cleared for public sharing.</div></div></section>
-<section class="section"><div class="wrap"><div class="section-head"><div class="kicker">04 / How I work</div><h2>Research first. Writing second. Polish always.</h2></div><div class="process"><article class="step"><strong>01</strong><h3>Understand</h3><p>I get to grips with the business, its audience, its services and the purpose of the content.</p></article><article class="step"><strong>02</strong><h3>Research</h3><p>I investigate the topic, check the details and build enough understanding to write with confidence.</p></article><article class="step"><strong>03</strong><h3>Write</h3><p>I shape the message around the brief, brand voice, reader and intended action.</p></article><article class="step"><strong>04</strong><h3>Refine</h3><p>I review, edit and work through client feedback so the final copy is clear and ready to use.</p></article></div></div></section>
-<section class="closing" id="contact"><div class="wrap"><div class="kicker">05 / Let's talk</div><h2>Have a brief, a big idea or a topic that needs making sense of?</h2><p>I'd love to hear about it. Get in touch to discuss copywriting, content strategy or a potential collaboration.</p><p style="margin-top:28px"><strong>Email:</strong> <a href="mailto:rughshana.sait@gmail.com">rughshana.sait@gmail.com</a><br><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/rughshanasait" target="_blank" rel="noopener">linkedin.com/in/rughshanasait</a></p></div></section>
-</main><footer class="wrap footer"><span>© <span id="year"></span> Rughshana Sait · Copywriting portfolio</span><span>Written with people in mind.</span></footer><script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-</body></html>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Rughshana <span>Sait.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">A little about me</a>
+        <a href="#approach">My approach</a>
+        <a href="#work">Selected work</a>
+        <a href="#contact">Say hello</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <span class="eyebrow">Copywriter · Storyteller · Professional overthinker</span>
+        <h1>Words should do more than <em>fill a space.</em></h1>
+        <p class="hero-copy">
+          I like my copy to make sense, make people think and, every now and then, make them laugh.
+          I write website copy and content that gives people a reason to stop scrolling, feel understood
+          and actually want to keep reading.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#work">Take a look at my work</a>
+          <a class="text-link" href="#about">A little more about me</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-label="Writing approach">
+      <div class="wrap"><span>Good research</span> ✳ <span>Human words</span> ✳ <span>A little wit</span> ✳ <span>No copy and paste personalities</span> ✳ <span>Good research</span></div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">01 / A little about me</div>
+          <div>
+            <h2>I want brands to feel <em>seen and heard.</em></h2>
+            <p class="section-intro">Not just read, clicked on and promptly forgotten. There should be a person behind the words, even when those words are selling something.</p>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I'm a copywriter who likes to understand things before trying to explain them to someone else. That means researching the topic, getting familiar with the brand and figuring out who we're actually talking to. Their age, expectations, sense of humour and the reason they're here all matter.</p>
+            <p>My love for poetry has probably had more of an influence on my professional writing than I first realised. Poetry taught me to pay attention to the little things: how people feel, what they don't always say out loud and how an ordinary moment can be put into words in a way that makes someone stop for a second.</p>
+            <p>I bring that same curiosity into copywriting. I want readers to recognise themselves in what they're reading. Maybe the copy explains something they hadn't understood before. Maybe it makes them smile. Ideally, it does both.</p>
+            <p>I'm also not particularly interested in writing another version of what every other brand is already saying. I'll research competitors, look for the gaps and ask myself what we can do differently. <strong>Similar is easy. Interesting takes a little more thought.</strong></p>
+            <p>And no, I'm not anti-AI. I'm anti-copy-and-paste. Tools can help with the process, but the first draft isn't automatically the finished product. There's a reason we review, question, edit and make the words sound like they belong to the brand.</p>
+          </div>
+          <aside class="pullquote">
+            <div class="quote-mark">“</div>
+            <blockquote>Make brands feel seen and heard, not just read and scrolled past.</blockquote>
+            <p>A thought that sums up quite a lot of how I approach writing.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="approach" id="approach">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">02 / How I think</div>
+          <div>
+            <h2>Good copy starts <em>before the writing.</em></h2>
+            <p class="section-intro">A clever line is lovely. A clever line that makes sense for the brand, the audience and the brief is even better.</p>
+          </div>
+        </div>
+        <div class="approach-grid">
+          <article class="approach-card">
+            <div class="number">01</div>
+            <h3>Understand the brief</h3>
+            <p>Who is the brand? Who is it speaking to? What is it trying to achieve, and why? I want the answers before I start playing around with words.</p>
+          </article>
+          <article class="approach-card">
+            <div class="number">02</div>
+            <h3>Find the human angle</h3>
+            <p>People connect with things they recognise. I look for the question, frustration, feeling or everyday moment that helps the reader relate to the message.</p>
+          </article>
+          <article class="approach-card">
+            <div class="number">03</div>
+            <h3>Give it personality</h3>
+            <p>Formal when it needs to be. Playful when it makes sense. A little humour never hurt anyone, provided it suits the audience and the brand.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">03 / Selected work</div>
+          <div>
+            <h2>A few things I've put <em>into words.</em></h2>
+            <p class="section-intro">A selection of website content, awareness writing and copywriting projects I've contributed to. Each brief has its own audience, personality and purpose, so the writing needs to know the difference.</p>
+          </div>
+        </div>
+        <div class="work-grid">
+          <article class="work-card">
+            <div>
+              <div class="work-type">Awareness content · Website</div>
+              <h3>HASA Awareness Hub</h3>
+              <p>What began as short awareness date write-ups grew into a homepage feature, dedicated landing page and individual informative articles. The aim was to make each topic researched, accessible and relatable to the people it affects.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div>
+              <div class="work-type">Website copy</div>
+              <h3>Plumrus</h3>
+              <p>Website copy shaped around the brand's offering, audience and the information visitors need to understand what the business does.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div>
+              <div class="work-type">Website content</div>
+              <h3>Barno</h3>
+              <p>Copywriting that considers how the brand communicates, what its audience needs to know and how the message comes together across the website.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div>
+              <div class="work-type">Website content</div>
+              <h3>Spaas</h3>
+              <p>Part of a wider collection of client content, with attention to clarity, brand alignment and making the information easy to follow.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div>
+              <div class="work-type">In-house content · BBWS</div>
+              <h3>Big Beard Web Solutions</h3>
+              <p>Website content, blogs, case studies and marketing copy, alongside ongoing edits to keep the brand's own messaging clear, accurate and consistent.</p>
+            </div>
+          </article>
+          <article class="work-card">
+            <div>
+              <div class="work-type">More client work</div>
+              <h3>Different briefs. Different voices.</h3>
+              <p>Additional work includes content for Fiducia Wealth, ACS, Sibona Ilanga Trust, Letsatsi Borutho Trust, Amandla Omoya Trust and other client projects.</p>
+            </div>
+          </article>
+        </div>
+        <p class="work-note">Some projects are presented as summaries because the full work may be subject to client ownership or confidentiality.</p>
+      </div>
+    </section>
+
+    <section class="internet">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">04 / A creative thought</div>
+          <div>
+            <h2>The internet gives us trends. <em>What we do with them is the fun part.</em></h2>
+            <p class="section-intro">I enjoy spotting familiar formats, cultural moments and online conversations that could give a brand a fresh way to connect with its audience.</p>
+          </div>
+        </div>
+        <div class="idea-panel">
+          <div>
+            <h3>Recognisable doesn't have to mean repetitive.</h3>
+            <p>A trend can be a useful starting point, not a substitute for an idea. The trick is knowing whether it fits the brand, whether the audience will get the reference and whether there's something worthwhile to say beyond joining in.</p>
+          </div>
+          <div class="idea-sticker">A little less “everyone's doing it”. A little more “this actually makes sense for us”.</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">05 / What I write</div>
+          <div>
+            <h2>Different formats. <em>One very important rule.</em></h2>
+            <p class="section-intro">The copy should suit the platform, the purpose and the people reading it. A website doesn't have to sound like a social caption, and a social caption doesn't need to sound like a policy document.</p>
+          </div>
+        </div>
+        <div class="skills-wrap">
+          <span class="skill">Website copy</span>
+          <span class="skill">Landing pages</span>
+          <span class="skill">Blog writing</span>
+          <span class="skill">Case studies</span>
+          <span class="skill">Email content</span>
+          <span class="skill">Newsletters</span>
+          <span class="skill">Content strategy</span>
+          <span class="skill">SEO content</span>
+          <span class="skill">Brand voice</span>
+          <span class="skill">Research</span>
+          <span class="skill">Creative concepts</span>
+          <span class="skill">Social media copy</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="process">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="section-kicker">06 / The process</div>
+          <div>
+            <h2>There is a method to <em>the overthinking.</em></h2>
+            <p class="section-intro">I take feedback seriously, keep track of what can be improved and carry those lessons into the next project. Apparently, rereading something six times is not a personality trait. It's quality control.</p>
+          </div>
+        </div>
+        <div class="process-list">
+          <article class="process-item">
+            <h3>Get the context</h3>
+            <p>Understand the brand, the brief, the audience and what the content needs to achieve.</p>
+          </article>
+          <article class="process-item">
+            <h3>Do the homework</h3>
+            <p>Research the topic, look at the landscape and find a useful angle that isn't simply more of the same.</p>
+          </article>
+          <article class="process-item">
+            <h3>Write with intent</h3>
+            <p>Choose the right tone, make the message clear and give the reader a reason to stay with it.</p>
+          </article>
+          <article class="process-item">
+            <h3>Read it. Then reread it.</h3>
+            <p>Edit for accuracy, flow, personality and all the little things that make the copy feel finished.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap experience">
+        <div>
+          <div class="section-kicker">07 / Experience</div>
+          <h2>A little of the <em>professional bit.</em></h2>
+        </div>
+        <div class="timeline">
+          <article class="role">
+            <h3>Copywriter</h3>
+            <div class="meta">Big Beard Web Solutions · November 2025 to present</div>
+            <p>Writing and refining website copy, blogs, case studies and marketing content for the business and its clients. The role also involves research, SEO considerations, brand alignment and content quality checks.</p>
+          </article>
+          <article class="role">
+            <h3>Marketing Intern</h3>
+            <div class="meta">Big Beard Web Solutions · November 2024 to November 2025</div>
+            <p>Built experience across marketing support, content creation, research and the day-to-day work that brings digital projects together.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div>
+          <div class="section-kicker">08 / Your turn</div>
+          <h2>Have a brief? <em>Let's make it interesting.</em></h2>
+          <p>If you're looking for copy that sounds like your brand, understands your audience and gives people a reason to keep reading, I'd love to hear what you're working on.</p>
+          <a class="button" href="mailto:rughshana.sait@gmail.com">Email me</a>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:rughshana.sait@gmail.com">rughshana.sait@gmail.com</a>
+          <a href="https://www.linkedin.com/in/rughshanasait" target="_blank" rel="noopener noreferrer">Find me on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© 2026 Rughshana Sait</span>
+      <strong>Written with intention. Edited with opinions.</strong>
+    </div>
+  </footer>
+</body>
+</html>
